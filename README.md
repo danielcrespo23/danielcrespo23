@@ -15,9 +15,9 @@ Me gusta hacer aplicaciones que resuelvan problemas reales: varios de mis proyec
 
 ## Tecnologías
 
-**Lenguajes:** Java · PHP · JavaScript · TypeScript · HTML · CSS · SQL
-**Frameworks:** Angular · React · Next.js · Tailwind CSS
-**Datos y herramientas:** MySQL · Docker · Git · GitHub · Vercel
+- **Lenguajes:** Java · PHP · JavaScript · TypeScript · HTML · CSS · SQL
+- **Frameworks:** Angular · React · Next.js · Tailwind CSS
+- **Datos y herramientas:** MySQL · Docker · Git · GitHub · Vercel
 
 ## Contacto
 
